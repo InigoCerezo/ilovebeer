@@ -1,6 +1,7 @@
 public class HolaMundo{
 	public static void main(String[] args){
 		System.out.println("Hola mundo");
-		System.out.println("¿Que tal?")
+		System.out.println("¿Que tal?");
+		//have we met before?
 	}
 }
